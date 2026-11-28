@@ -43,9 +43,9 @@ Vincent-Lübeck-Gymnasium, Stade | 2004 – 2013 | Grade: 1.9
 ## Work Experience
 
 ### Co-Founder & Product Engineer
-**Preeo UG (haftungsbeschränkt)** | Nov 2025 – Present
+**Pree::o UG (haftungsbeschränkt)** | Nov 2025 – Dec 2026
 
-- Company I founded with Anneke Flechtner to build health & lifestyle consumer apps.
+- Founded to build health & lifestyle consumer apps.
 - Designed & built the [Preeo](https://apps.apple.com/de/app/preeo/id6756069271?l=en-GB) and [Chaase](https://apps.apple.com/us/app/chaase/id6772221212) apps.
 - Built the complete app, AI infrastructure, and backend.
 - Created the product concepts and held user interviews.
@@ -123,15 +123,15 @@ Vincent-Lübeck-Gymnasium, Stade | 2004 – 2013 | Grade: 1.9
 
 ## Skills (Buzzwords)
 
-- **AI Tools**: Versed in using Cursor, Claude Code, Codex, Gemini CLI, dartantic AI, Firebase Genkit, OpenAI API, and Gemini API
-- **Mobile**: Flutter and Dart, Android, Kotlin and Java, unit testing, integration testing
-- **Web**: HTML, CSS, TypeScript, JavaScript, Angular, React
-- **Backend**: Java (Spring), Go, Python, Node.js, TypeScript, Dart (Frog, Serverpod)
+- **AI Tools**: Cursor, Claude Code, Codex, T3 Code, Gemini CLI, Firebase Genkit, OpenAI API, Gemini API, OpenRouter, Vercel AI SDK
+- **AI Engineering**: MCP, RAG & Vector Search, Agent Orchestration, Evals & Benchmarking
+- **Mobile**: Flutter, Dart, Android, Kotlin, Java, unit testing, integration testing
+- **Web & Desktop**: HTML, TypeScript, JavaScript, Angular, React, Tauri
+- **Backend**: Java (Spring), Go, Python, Node.js, Dart (Frog, Serverpod)
 - **Blockchain**: Ethereum, Tendermint, Hyperledger
-- **DevOps**: Git Flow, CI/CD (Fastlane, GitLab, Bitrise), QA, Cloud (Azure, AWS, Firebase)
-- **Design**: Basic design principles, UX, mockups, Figma, Sketch
-- **Management**: Agile project management, Scrum, DevOps culture
-- **Project Management**: Jira, Confluence, Trello
+- **DevOps & Cloud**: Git Flow, CI/CD (Fastlane, GitLab, Bitrise), QA, Azure, AWS, Firebase, Cloudflare Workers, IaC, Alchemy, DevOps culture
+- **Design**: Basic design principles, UX, mockups, Figma
+- **Product & Leadership**: End-to-End Product Ownership, Technical Leadership, agile project management, Scrum, Jira, Confluence, Trello
 
 ## Certifications
 
