@@ -1,24 +1,26 @@
-# Hi there! 👋 I'm Christopher Marx
+# Hey, I'm Chris 👋
 
-Welcome to my corner of GitHub! 😄 I'm a **freelancer** specializing in **Flutter** and **Dart**, building sleek apps and smart backends. 🧑‍💻
+Product engineer, freelancer & tinkerer from Hamburg. I like building pretty much everything software.
 
-### A little about me
+I spent years building apps with Flutter & Dart. These days I'm all in on AI-assisted development and exploring what I can make with it. Apps, little tools, backends, video experiments — usually there's another idea waiting to be built.
 
-🌍 Based in **Hamburg**, Germany, where I enjoy the cozy blend of tech vibes and maritime charm. <br>
-🛠️ Passionate about **exploring different technologies**—always on the lookout for something new to learn or build! <br>
-✨ Absolutely *fond* of **Dart**—it's my go-to for everything, from mobile apps to crafting **backend magic**. <br>
-🎉 Outside of code, I enjoy a good mix of running 🏃, surfing 🏄, board games 🎲, cooking and eating 🍳.
+I care about how things feel to use and whether they actually help someone. Architecture serves the product. Ship something useful, learn from it, keep going.
 
----
+### A few things I've built
 
-### What you’ll find here
+- **[cmrx-video-toolkit](https://github.com/ChrisMarxDev/cmrx-video-toolkit)** — Open tools and agent skills for AI-assisted video editing. Making video programmable is a fun rabbit hole.
+- **[Tinkercloud](https://github.com/ChrisMarxDev/tinkercloud)** — A tiny, self-hostable cloud for quickly deploying small AI apps.
+- **[Cookd](https://cookd.app/)** — Create recipes together with AI. I like cooking; naturally, that became an app too.
+- **[Custom Bingo](https://apps.apple.com/de/app/custom-bingo-no-signup/id6746847085?l=en-GB)** — Built for a stag do. Somehow ended up with a few thousand downloads.
 
-- 💻 Flutter apps that are as smooth as butter 🧈.
-- 🛠️ Backend experiments powered by Dart (because backend should be fun too!).
-- 🚀 Personal projects where I dive into exciting tech and ideas.
+I also co-founded Preeo, where I designed and built the [Preeo](https://apps.apple.com/de/app/preeo/id6756069271?l=en-GB) and [Chaase](https://apps.apple.com/us/app/chaase/id6772221212) apps, including their AI infrastructure and backends.
 
----
+### Work & community
 
-💡 Let’s build something awesome together! Feel free to reach out or browse around.
+Freelancing since 2020, building products and helping teams figure things out. Past and present clients include NORMA, BMW, REWE, Deutz and Xayn.
 
-Thanks for stopping by! 😊
+I co-lead the [Flutter DACH community](https://www.meetup.com/de-DE/flutter-dach/) and host the [Flutter DACH podcast](https://open.spotify.com/show/2NBzKyS8LTiGgajzkXkJoa).
+
+Away from the keyboard: running, surfing, board games, cooking and eating whatever came out of that last one.
+
+[Website](https://christopher-marx.de) · [Email](mailto:dev@christopher-marx.de) · [Résumé](https://github.com/ChrisMarxDev/ChrisMarxDev/blob/main/RESUME.md)
